@@ -1,0 +1,77 @@
+.main-container {
+  display: flex;
+  max-width: 1000px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+aside {
+  background-color: #580d00;
+  color: #d9d9d9;
+  padding: 2rem;
+  min-width: 30%;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  border: solid 2px antiquewhite;
+  border-radius: 5px;
+}
+.skills-container {
+  margin: 2rem 0;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.contact-container ul {
+  list-style: none;
+  padding: 0;
+}
+.contact-container ul li {
+  padding-bottom: 5px;
+}
+.contact-container ul .mail {
+  background: url('./assets/mail-icon.png') no-repeat left center;
+  padding-left: 30px;
+}
+.contact-container ul .phone {
+  background: url('./assets/phone-icon.png') no-repeat left center;
+  padding-left: 30px;
+}
+.contact-container ul .location {
+  background: url('./assets/location-icon.png') no-repeat left center;
+  padding-left: 30px;
+}
+.contact-container ul .linkedin {
+  background: url('./assets/linkedin-icon.png') no-repeat left center;
+  padding-left: 30px;
+}
+section {
+  padding: 2rem 1rem;
+  text-align: justify;
+}
+.header-container {
+  text-align: center;
+  color: #580d00;
+}
+.header-container hr {
+  width: 50%;
+}
+h1 {
+  font-size: 40px;
+}
+.summary-container hr,
+.experience-container hr {
+  display: flex;
+  width: 20%;
+  margin-left: 0;
+}
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+}
+.experience-header p {
+  color: #580d00;
+}
